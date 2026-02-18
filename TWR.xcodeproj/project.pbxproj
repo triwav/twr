@@ -1,0 +1,381 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		014CF285A96F975F3D865AF5 /* AircraftNode.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5DC464BDB7F0AA898C7F38A /* AircraftNode.swift */; };
+		263489F6DD4E1DCF16171E48 /* CommandRadialMenuNode.swift in Sources */ = {isa = PBXBuildFile; fileRef = E3EF1919ED48CD53F9B9C579 /* CommandRadialMenuNode.swift */; };
+		4C9DB301F55A1D86CC33D721 /* GameScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71E2929630B6A1C0024A1D92 /* GameScene.swift */; };
+		8F2C9709706C248BFDF98994 /* TWRApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B23FF6817905E92532312991 /* TWRApp.swift */; };
+		B0F20785CFD043449B3623AA /* TaxiNode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B19BF1A64FD8D3B4C31105F /* TaxiNode.swift */; };
+		B580079FF86D95439F3BFF96 /* PilotVoiceManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = D32AA7CF8375022CC77B9A08 /* PilotVoiceManager.swift */; };
+		C71F2FBAC5682957F767F85E /* TaxiwayGraph.swift in Sources */ = {isa = PBXBuildFile; fileRef = DEC02CBC45EDBD35BD41C038 /* TaxiwayGraph.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		1B19BF1A64FD8D3B4C31105F /* TaxiNode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaxiNode.swift; sourceTree = "<group>"; };
+		71E2929630B6A1C0024A1D92 /* GameScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameScene.swift; sourceTree = "<group>"; };
+		B23FF6817905E92532312991 /* TWRApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TWRApp.swift; sourceTree = "<group>"; };
+		B689BE641CF0824D0050D510 /* TWR.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = TWR.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C5DC464BDB7F0AA898C7F38A /* AircraftNode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AircraftNode.swift; sourceTree = "<group>"; };
+		D32AA7CF8375022CC77B9A08 /* PilotVoiceManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PilotVoiceManager.swift; sourceTree = "<group>"; };
+		DEC02CBC45EDBD35BD41C038 /* TaxiwayGraph.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaxiwayGraph.swift; sourceTree = "<group>"; };
+		E3EF1919ED48CD53F9B9C579 /* CommandRadialMenuNode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommandRadialMenuNode.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0B4E776062DB254A2CA9AE14 /* TWR */ = {
+			isa = PBXGroup;
+			children = (
+				4AA07B28DA71E03259A8C7EB /* Actors */,
+				4D380704B88CDF890E06EEFF /* App */,
+				43763A6F464CEBD03E02C8D7 /* Audio */,
+				755DED38A51777448E8DFBDA /* Navigation */,
+				2817A225F8E6A80C015B7942 /* Scenes */,
+				12DEFA59D6DB51DEA616BAA4 /* UI */,
+			);
+			name = TWR;
+			path = Sources/TWR;
+			sourceTree = "<group>";
+		};
+		12DEFA59D6DB51DEA616BAA4 /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				E3EF1919ED48CD53F9B9C579 /* CommandRadialMenuNode.swift */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		2817A225F8E6A80C015B7942 /* Scenes */ = {
+			isa = PBXGroup;
+			children = (
+				71E2929630B6A1C0024A1D92 /* GameScene.swift */,
+			);
+			path = Scenes;
+			sourceTree = "<group>";
+		};
+		43763A6F464CEBD03E02C8D7 /* Audio */ = {
+			isa = PBXGroup;
+			children = (
+				D32AA7CF8375022CC77B9A08 /* PilotVoiceManager.swift */,
+			);
+			path = Audio;
+			sourceTree = "<group>";
+		};
+		4AA07B28DA71E03259A8C7EB /* Actors */ = {
+			isa = PBXGroup;
+			children = (
+				C5DC464BDB7F0AA898C7F38A /* AircraftNode.swift */,
+			);
+			path = Actors;
+			sourceTree = "<group>";
+		};
+		4D380704B88CDF890E06EEFF /* App */ = {
+			isa = PBXGroup;
+			children = (
+				B23FF6817905E92532312991 /* TWRApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		755DED38A51777448E8DFBDA /* Navigation */ = {
+			isa = PBXGroup;
+			children = (
+				1B19BF1A64FD8D3B4C31105F /* TaxiNode.swift */,
+				DEC02CBC45EDBD35BD41C038 /* TaxiwayGraph.swift */,
+			);
+			path = Navigation;
+			sourceTree = "<group>";
+		};
+		7DF404FC9F11FB1BDF7D9AC5 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B689BE641CF0824D0050D510 /* TWR.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		ED75155B30FB80225D2FD450 = {
+			isa = PBXGroup;
+			children = (
+				0B4E776062DB254A2CA9AE14 /* TWR */,
+				7DF404FC9F11FB1BDF7D9AC5 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		2EF7EA8D0A881FC5CA400EE8 /* TWR */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1DC74032C083DF13AFF1C8AD /* Build configuration list for PBXNativeTarget "TWR" */;
+			buildPhases = (
+				7111A958D4E03CC2D46C6AD7 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TWR;
+			packageProductDependencies = (
+			);
+			productName = TWR;
+			productReference = B689BE641CF0824D0050D510 /* TWR.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		FE01EF48AEA3362768DC6C31 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					2EF7EA8D0A881FC5CA400EE8 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = AF66A72D6FA7BC309462B35F /* Build configuration list for PBXProject "TWR" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = ED75155B30FB80225D2FD450;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				2EF7EA8D0A881FC5CA400EE8 /* TWR */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		7111A958D4E03CC2D46C6AD7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				014CF285A96F975F3D865AF5 /* AircraftNode.swift in Sources */,
+				263489F6DD4E1DCF16171E48 /* CommandRadialMenuNode.swift in Sources */,
+				4C9DB301F55A1D86CC33D721 /* GameScene.swift in Sources */,
+				B580079FF86D95439F3BFF96 /* PilotVoiceManager.swift in Sources */,
+				8F2C9709706C248BFDF98994 /* TWRApp.swift in Sources */,
+				B0F20785CFD043449B3623AA /* TaxiNode.swift in Sources */,
+				C71F2FBAC5682957F767F85E /* TaxiwayGraph.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		2C8508A564A7A8F9530A4152 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		41586366CC2808525BD4F915 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.bleighty.twr;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		4A9C82B5633C1077EDC91CFF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		BBA9E9334A90EFC5DD4BDFD4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.bleighty.twr;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1DC74032C083DF13AFF1C8AD /* Build configuration list for PBXNativeTarget "TWR" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4A9C82B5633C1077EDC91CFF /* Debug */,
+				2C8508A564A7A8F9530A4152 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		AF66A72D6FA7BC309462B35F /* Build configuration list for PBXProject "TWR" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BBA9E9334A90EFC5DD4BDFD4 /* Debug */,
+				41586366CC2808525BD4F915 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = FE01EF48AEA3362768DC6C31 /* Project object */;
+}
